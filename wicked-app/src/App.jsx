@@ -26,7 +26,8 @@ function getMondayOfWeek(date) {
 }
 
 function buildShows(weeksAhead = 16) {
-  const today = new Date(); today.setHours(0,0,0,0)
+  const today = new Date()
+  today.setHours(0,0,0,0)
   const todayStr = today.toISOString().slice(0,10)
   const monday = getMondayOfWeek(today)
   const shows = []
