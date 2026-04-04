@@ -200,7 +200,7 @@ function AddModal({ onClose, onAdd }) {
   return (
     <div style={{ position:'fixed', inset:0, background:'#00000055', zIndex:100, display:'flex', alignItems:'center', justifyContent:'center', padding:20 }} onClick={onClose}>
       <div style={{ background:'#fff', borderRadius:14, padding:24, width:'100%', maxWidth:350, boxShadow:'0 20px 40px rgba(0,0,0,0.15)' }} onClick={e=>e.stopPropagation()}>
-        <img src={LOGO} alt="Wicked" style={{ height:24, marginBottom:14 }} />
+        <img src={LOGO} alt="Wicked" style={{ height:24, marginBottom:14, display:'block' }} />
         <p style={{ fontFamily:"'DM Mono',monospace", fontSize:10, color:'#9ca3af', textTransform:'uppercase', letterSpacing:'0.08em', marginBottom:18 }}>Extra or rescheduled performance</p>
         <div style={{ display:'flex', flexDirection:'column', gap:12 }}>
           <div><label style={lS}>Date</label><input type="date" style={iS} value={date} onChange={e=>setDate(e.target.value)}/></div>
@@ -303,7 +303,7 @@ export default function App() {
     <div style={{ minHeight:'100vh', background:'#f3f4f6', paddingBottom:60 }}>
       <div style={{ background:'#fff', borderBottom:'1px solid #e5e7eb', padding:'13px 18px', display:'flex', alignItems:'center', justifyContent:'space-between', position:'sticky', top:0, zIndex:10, boxShadow:'0 1px 4px rgba(0,0,0,0.06)' }}>
         <div style={{ display:'flex', alignItems:'center', gap:12 }}>
-          <img src={LOGO} alt="Wicked" style={{ height:26 }} />
+          <img src={LOGO} alt="Wicked" style={{ height:26, filter:'brightness(0)' }} />
           <span style={{ fontFamily:"'DM Mono',monospace", fontSize:10, color:'#6b7280', background:'#f3f4f6', border:'1px solid #e5e7eb', padding:'3px 9px', borderRadius:20, letterSpacing:'0.06em' }}>LX DESK · GUEST SEATS</span>
         </div>
         <div style={{ display:'flex', alignItems:'center', gap:10 }}>
