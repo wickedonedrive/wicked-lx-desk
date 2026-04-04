@@ -28,14 +28,14 @@ function getMondayOfWeek(date) {
 function buildShows(weeksAhead = 16) {
   const now = new Date()
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate())
-  const todayStr = today.toISOString().slice(0,10)
+  const todayStr = `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`
   const monday = getMondayOfWeek(today)
   const shows = []
   for (let w = 0; w < weeksAhead; w++) {
     for (const { day, time, label } of TEMPLATE) {
       const d = new Date(monday)
       d.setDate(monday.getDate() + w * 7 + DAY_OFFSETS[day])
-      const date = d.toISOString().slice(0,10)
+      const date = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`
       if (date < todayStr) continue
       shows.push({ id:`wicked-${date}-${time.replace(':','')}`, date, time, label })
     }
