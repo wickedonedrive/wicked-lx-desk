@@ -19,9 +19,10 @@ const TEMPLATE = [
 ]
 
 function getMondayOfWeek(date) {
-  const d = new Date(date); d.setHours(0,0,0,0)
+  const d = new Date(date); d.setHours(12,0,0,0)
   const dow = d.getDay()
   d.setDate(d.getDate() - (dow === 0 ? 6 : dow - 1))
+  d.setHours(0,0,0,0)
   return d
 }
 
