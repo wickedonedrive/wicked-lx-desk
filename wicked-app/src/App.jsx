@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react'
 import { supabase } from './supabase.js'
 
-const LOGO = "wicked-app/wicked-london.jpeg"
+const LOGO = "/wicked-london.jpeg"
 const DAY_OFFSETS = { Tue:1, Wed:2, Thu:3, Fri:4, Sat:5, Sun:6 }
 const NUM_TO_SHORT = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat']
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
