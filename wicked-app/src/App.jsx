@@ -303,7 +303,7 @@ export default function App() {
     <div style={{ minHeight:'100vh', background:'#f3f4f6', paddingBottom:60 }}>
       <div style={{ background:'#fff', borderBottom:'1px solid #e5e7eb', padding:'13px 18px', display:'flex', alignItems:'center', justifyContent:'space-between', position:'sticky', top:0, zIndex:10, boxShadow:'0 1px 4px rgba(0,0,0,0.06)' }}>
         <div style={{ display:'flex', alignItems:'center', gap:12 }}>
-          <img src={LOGO} alt="Wicked" style={{ height:26, filter:'brightness(0)' }} />
+         <img src={LOGO} alt="Wicked" style={{ height:'auto', width:120 }} />
           <span style={{ fontFamily:"'DM Mono',monospace", fontSize:10, color:'#6b7280', background:'#f3f4f6', border:'1px solid #e5e7eb', padding:'3px 9px', borderRadius:20, letterSpacing:'0.06em' }}>LX DESK · GUEST SEATS</span>
         </div>
         <div style={{ display:'flex', alignItems:'center', gap:10 }}>
